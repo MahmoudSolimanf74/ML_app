@@ -1,0 +1,3 @@
+# Keep the training notebook and bytecode out of GitHub language stats.
+ML/data/*.ipynb linguist-vendored
+__pycache__/** linguist-generated linguist-vendored
